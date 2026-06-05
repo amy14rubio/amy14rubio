@@ -18,7 +18,7 @@
 
 <br>
 
-<div align="center" style="max-width: 50%; margin: auto;">
+<div align="center">
 
 ### Tech Stack ⋆౨ৎ˚⟡˖ ࣪
 
@@ -51,16 +51,12 @@
 
 ### Let's connect ⋆౨ৎ˚⟡˖ ࣪
 
-![Gmail](https://img.shields.io/badge/Gmail-fa6a5c?style=for-the-badge&logo=gmail&logoColor=white&link=amyruth.rubio%40gmail.com)
-![LinkedIn](https://img.shields.io/badge/LinkedIn-72a3ed?style=for-the-badge&logoColor=white&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Famyruth-rubio%2F)
+[![Gmail](https://img.shields.io/badge/Gmail-fa6a5c?style=for-the-badge&logo=gmail&logoColor=white&link=amyruth.rubio%40gmail.com)](mailto:amyruth.rubio@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-72a3ed?style=for-the-badge&logoColor=white&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Famyruth-rubio%2F)](https://www.linkedin.com/in/amyruth-rubio/)
 
 <br>
 
-</div>
-
-<div align="center">
-
-```
+<pre>
 
 ────────────────────────────────────────
 
@@ -75,8 +71,7 @@ When anxiety was great within me, your consolation brought me joy.
 
 ────────────────────────────────────────
 
-```
-
+</pre>
 </div>
 
 <!-- Badge Color Codes -->
