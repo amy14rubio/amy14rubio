@@ -6,23 +6,19 @@
 ⟢ Born and raised in Queens, NY <br>
 ⟢ Outside of work I like graphic design, video editing, playing music, and listening to podcasts <br>
 
-> Psalms 94:18-19 <br>
-> When I said, "My foot is slipping," your unfailing love, Lord, supported me. <br>
-> When anxiety was great within me, your consolation brought me joy.
-
 <br>
 
 ### Featured Projects જ⁀➴
 
-| Project                                                                              | Stack                                             | Status         | Description                                                                                              |
-| ------------------------------------------------------------------------------------ | ------------------------------------------------- | -------------- | -------------------------------------------------------------------------------------------------------- |
-| [**Quiz App**](https://github.com/amy14rubio/swe-project-1-cli-app)                  | Node.js, React.js, HTML, CSS, Tailwind JavaScript | In Progress... | A quiz game with CLI, React, and web versions where users can create quizzes and share them with friends |
-| [**Birthday Arcade Game**](https://github.com/amy14rubio/happy-birthday-arcade-game) | HTML, CSS, JavaScript                             | Complete       | A time-based arcade game where you score points collecting gifts                                         |
-| [**Rock Paper Scissors Game**](https://github.com/amy14rubio/rock-paper-scissors)    | Node.js, CLI                                      | Complete       | Play the classic player-vs-computer game with fun ASCII art animations                                   |
+| Project                                                                                                            | Stack                                         | Status      | Description                                                       |
+| ------------------------------------------------------------------------------------------------------------------ | --------------------------------------------- | ----------- | ----------------------------------------------------------------- |
+| [**Music Journal App**](https://github.com/The-Marcy-Lab-School-Assignments/full-stack-project-remix-amy14rubio-1) | React, Express, PostgreSQL, Node.js           | In Progress | A full-stack app for tracking music practice, goals, and progress |
+| [**ReadMe Maybe?**](https://github.com/amy-abel-mls/mod-4-project)                                                 | JavaScript, HTML, CSS, Vite, Open Library API | Complete    | A book discovery app with search, recommendations, and favorites  |
+| [**Valentine's Day Letter App**](https://github.com/amy14rubio/valentines-day-letter-app)                          | React, Tailwind CSS, Supabase, Firebase       | Complete    | A personalized letter-sharing app with privacy-protected messages |
 
 <br>
 
-<div align="center">
+<div align="center" style="max-width: 50%; margin: auto;">
 
 ### Tech Stack ⋆౨ৎ˚⟡˖ ࣪
 
@@ -33,19 +29,23 @@
 ![CSS](https://img.shields.io/badge/CSS-grey?style=for-the-badge&logo=css&logoColor=d1a7fa)
 ![Python](https://img.shields.io/badge/Python-grey?style=for-the-badge&logo=python&logoColor=89bde8)
 
-#### Frameworks & Libraries
+#### Libraries / Frameworks / Environments
 
 ![Node](https://img.shields.io/badge/Node.js-grey?style=for-the-badge&logo=node.js&logoColor=88d973)
 ![React](https://img.shields.io/badge/React-grey?style=for-the-badge&logo=react&logoColor=9eeaff)
+![Express](https://img.shields.io/badge/express-grey?style=for-the-badge&logo=express)
+![Electron](https://img.shields.io/badge/electron-grey?style=for-the-badge&logo=electron&logoColor=9eeaff)
+![PostgreSQL](https://img.shields.io/badge/postgresql-grey?style=for-the-badge&logo=postgresql&logoColor=c7d5ff)
+![Supabase](https://img.shields.io/badge/supabase-grey?style=for-the-badge&logo=supabase&logoColor=65fcb8)
+![Firebase](https://img.shields.io/badge/Firebase-grey?style=for-the-badge&logo=firebase&logoColor=%23fa917d)
 ![Tailwind](https://img.shields.io/badge/Tailwind-grey?style=for-the-badge&logo=tailwind%20CSS&logoColor=%239eeaff)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-grey?style=for-the-badge&logo=bootstrap&logoColor=%23d8b8ff)
 
-#### Tools
+#### Tools & Testing
 
 ![GitHub](https://img.shields.io/badge/GitHub-grey?style=for-the-badge&logo=github)
 ![Git](https://img.shields.io/badge/Git-grey?style=for-the-badge&logo=git&logoColor=fa917d)
 ![Vite](https://img.shields.io/badge/Vite-grey?style=for-the-badge&logo=vite&logoColor=d8b8ff)
-![Firebase](https://img.shields.io/badge/Firebase-grey?style=for-the-badge&logo=firebase&logoColor=%23fa917d)
 
 <br>
 
@@ -56,11 +56,25 @@
 
 <br>
 
+</div>
+
+<div align="center">
+
 ```
+
+────────────────────────────────────────
+
+Psalms 94:18–19
+When I said, "My foot is slipping," your unfailing love, Lord, supported me.
+When anxiety was great within me, your consolation brought me joy.
+
   へ         ╱|
    ૮ - ՛)  ♡   (` - 7.
    / ⁻ ៸|      |、⁻〵
  乀 (ˍ,ل ل      じしˍ)ノ
+
+────────────────────────────────────────
+
 ```
 
 </div>
