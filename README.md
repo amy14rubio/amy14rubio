@@ -2,7 +2,7 @@
 
 ### About Me જ⁀➴
 
-⟢ Student at the [Marcy Lab School](https://www.marcylabschool.org/) studying to become a Software Engineer <br>
+⟢ Graduate of the <a href="https://www.marcylabschool.org/" target="_blank">Marcy Lab School</a> pursuing a career in Software Engineering <br>
 ⟢ Born and raised in Queens, NY <br>
 ⟢ Outside of work I like graphic design, video editing, playing music, and listening to podcasts <br>
 
@@ -12,9 +12,9 @@
 
 | Project                                                                                                            | Stack                                         | Status      | Description                                                       |
 | ------------------------------------------------------------------------------------------------------------------ | --------------------------------------------- | ----------- | ----------------------------------------------------------------- |
+| [**Lead-Dux**](https://github.com/team1-unity/lead-dux)                          | React, Firebase, Python, Gemini API       | Complete    | A gamified leadership and community platform |
 | [**Music Journal App**](https://github.com/The-Marcy-Lab-School-Assignments/full-stack-project-remix-amy14rubio-1) | React, Express, PostgreSQL, Node.js           | In Progress | A full-stack app for tracking music practice, goals, and progress |
 | [**ReadMe Maybe?**](https://github.com/amy-abel-mls/mod-4-project)                                                 | JavaScript, HTML, CSS, Vite, Open Library API | Complete    | A book discovery app with search, recommendations, and favorites  |
-| [**Valentine's Day Letter App**](https://github.com/amy14rubio/valentines-day-letter-app)                          | React, Tailwind CSS, Supabase, Firebase       | Complete    | A personalized letter-sharing app with privacy-protected messages |
 
 <br>
 
@@ -40,11 +40,15 @@
 ![Firebase](https://img.shields.io/badge/Firebase-grey?style=for-the-badge&logo=firebase&logoColor=%23fa917d)
 ![Tailwind](https://img.shields.io/badge/Tailwind-grey?style=for-the-badge&logo=tailwind%20CSS&logoColor=%239eeaff)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-grey?style=for-the-badge&logo=bootstrap&logoColor=%23d8b8ff)
+![Capacitor](https://img.shields.io/badge/Capacitor-grey?style=for-the-badge&logo=capacitor&logoColor=%2396d4ff)
+![MapLibre](https://img.shields.io/badge/MapLibre-grey?style=for-the-badge&logo=maplibre&logoColor=%23a1c8ff)
 
 #### Tools & Testing
 
+![Claude Code](https://img.shields.io/badge/Claude%20Code-grey?style=for-the-badge&logo=claudecode&logoColor=%23fcad92)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-grey?style=for-the-badge&logo=googlegemini&logoColor=%23d8b8ff)
 ![GitHub](https://img.shields.io/badge/GitHub-grey?style=for-the-badge&logo=github)
-![Git](https://img.shields.io/badge/Git-grey?style=for-the-badge&logo=git&logoColor=fa917d)
+![Git](https://img.shields.io/badge/Git-grey?style=for-the-badge&logo=git&logoColor=%23fcad92)
 ![Vite](https://img.shields.io/badge/Vite-grey?style=for-the-badge&logo=vite&logoColor=d8b8ff)
 
 <br>
@@ -73,19 +77,6 @@ When anxiety was great within me, your consolation brought me joy.
 
 </pre>
 </div>
-
-<!-- Badge Color Codes -->
-<!-- JavaScript: fff287 -->
-<!-- HTML5: ffb19c -->
-<!-- CSS: c78fff -->
-<!-- React: 9eeaff -->
-<!-- Python: 89bde8 -->
-<!-- Node.js: 88d973 -->
-<!-- Git: fa917d -->
-<!-- Vite: d8b8ff -->
-<!-- Gmail: fa6a5c -->
-<!-- LinkedIn: 72a3ed -->
-<!-- Tailwind: 9eeaff -->
 
 <!-- Typing SVG Generator:
 https://readme-typing-svg.demolab.com/demo/?font=Tiny5&size=30&color=36ADFF&vCenter=true&random=true&lines=Hi%2C+I%27m+Amyruth!+(%CB%B6%CB%99%E1%B5%95%CB%99+)%EF%BE%89%EF%BE%9E -->
