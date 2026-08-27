@@ -2,7 +2,7 @@
 
 ### About Me જ⁀➴
 
-⟢ Graduate of the <a href="https://www.marcylabschool.org/" target="_blank">Marcy Lab School</a> pursuing a career in Software Engineering <br>
+⟢ Graduate of the [Marcy Lab School](https://www.marcylabschool.org) pursuing a career in Software Engineering <br>
 ⟢ Born and raised in Queens, NY <br>
 ⟢ Outside of work I like graphic design, video editing, playing music, and listening to podcasts <br>
 
@@ -43,7 +43,7 @@
 ![Capacitor](https://img.shields.io/badge/Capacitor-grey?style=for-the-badge&logo=capacitor&logoColor=%2396d4ff)
 ![MapLibre](https://img.shields.io/badge/MapLibre-grey?style=for-the-badge&logo=maplibre&logoColor=%23a1c8ff)
 
-#### Tools & Testing
+#### AI / Tools / Testing
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-grey?style=for-the-badge&logo=claudecode&logoColor=%23fcad92)
 ![Gemini API](https://img.shields.io/badge/Gemini%20API-grey?style=for-the-badge&logo=googlegemini&logoColor=%23d8b8ff)
