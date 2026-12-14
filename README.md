@@ -9,6 +9,7 @@
 <br>
 
 ### Featured Projects જ⁀➴
+
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
@@ -32,10 +33,7 @@
   </tr>
 </table>
 
-
-
 <br>
-
 
 ### Tech Stack જ⁀➴
 
@@ -94,8 +92,8 @@ When anxiety was great within me, your consolation brought me joy.
   /    づ ♡
 
 ────────────────────────────────────────
-</pre>
 </div>
+</pre>
 
 <!-- Typing SVG Generator:
 https://readme-typing-svg.demolab.com/demo/?font=Tiny5&size=30&color=36ADFF&vCenter=true&random=true&lines=Hi%2C+I%27m+Amyruth!+(%CB%B6%CB%99%E1%B5%95%CB%99+)%EF%BE%89%EF%BE%9E -->
