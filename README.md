@@ -12,25 +12,19 @@
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-    <a href="https://github.com/amy14rubio/simple-bible-memory">
-    <h3>Simple Bible Memory</h3>
-    </a>
+    <h3><a href="https://github.com/amy14rubio/simple-bible-memory">Simple Bible Memory</a></h3>
     <p>Making Scripture memorization fun through shared verse collections and interactive study modes</p>
     <p>React | TypeScript | Firebase </p>
     <br>
     </td>
     <td width="33%" valign="top" align="center">
-    <a href="https://github.com/amy14rubio/setlist-builder">
-    <h3>Setlist Builder</h3>
-    </a>
+    <h3><a href="https://github.com/amy14rubio/setlist-builder">Setlist Builder</a></h3>
     <p>Turning weekly church song lists into ready-to-use rehearsal projects for worship teams</p>
     <p>Python | PySide6 | OCR </p>
     <br>
     </td>
     <td width="33%" valign="top" align="center">
-    <a href="https://github.com/amy14rubio/church-website-template">
-    <h3>Church Website Template</h3>
-    </a>
+    <h3><a href="https://github.com/amy14rubio/church-website-template">Church Website Template</a></h3>
     <p>A church website with built-in content and event management through flexible admin controls</p>
     <p>React | TypeScript | Firebase </p>
     <br>
